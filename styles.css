@@ -35,6 +35,7 @@ nav a { padding-block: 12px }
 #contact { scroll-margin-top: 32px }
 .contact-line { display: grid; grid-template-columns: 3.25em minmax(0, 140px); align-items: baseline; gap: 12px; margin-top: 1em }
 .contact-line span { border-bottom: 1px solid #aaa }
+.contact-line a { grid-column: 1 / -1; justify-self: start; text-decoration: underline; text-underline-offset: 4px }
 #work { padding: clamp(32px, 5svh, 70px) 5vw; display: flex; flex-direction: column-reverse; gap: clamp(24px, 4svh, 52px); width: min(100%, 1060px); margin: auto }
 #work h2 { font-size: clamp(44px,5vw,78px); letter-spacing: -.06em; font-weight: 500; line-height: 1 }
 .projects { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: min(1vw, 16px); width: min(100%, clamp(520px, 88svh, 910px)); margin: auto }
