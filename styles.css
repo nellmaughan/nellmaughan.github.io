@@ -33,7 +33,24 @@ nav a { padding-block: 12px }
 #info ul { list-style: none; margin: 0; padding: 0; line-height: 1.7 }
 .experience { grid-column: 2; grid-row: 3 }
 #contact { scroll-margin-top: 32px }
-#contact a { text-decoration: underline; text-underline-offset: 4px; overflow-wrap: anywhere }
+#contact fieldset { min-width: 0; margin: 0; padding: 0; border: 0 }
+#contact label { display: block; font-size: .9rem; font-weight: bold; margin-bottom: 4px }
+#contact input, #contact textarea {
+  display: block;
+  width: 100%;
+  border: 1px solid #888;
+  background: white;
+  color: inherit;
+  font: inherit;
+  padding: 10px;
+  margin-bottom: 14px;
+  border-radius: 0;
+}
+#contact textarea { resize: vertical }
+#contact button { background: #111; color: white; font: inherit; padding: 11px 18px; border: 0; cursor: pointer }
+#contact button:enabled:hover { background: #444 }
+#contact :disabled:is(button, input, textarea) { opacity: .55; cursor: not-allowed }
+#contact [role="status"] { margin-bottom: 16px }
 .phone { display: flex; align-items: baseline; gap: 12px; margin-top: 1em }
 .phone span { width: 140px; border-bottom: 1px solid #aaa }
 #work { padding: clamp(32px, 5svh, 70px) 5vw; display: flex; flex-direction: column-reverse; gap: clamp(24px, 4svh, 52px); width: min(100%, 1060px); margin: auto }
