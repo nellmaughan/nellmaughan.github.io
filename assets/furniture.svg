@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="chair" viewBox="0 0 110 100">
+    <path fill="#302217" opacity=".13" d="M18 26 2 47 47 89 80 95 99 77Z"/>
+    <path stroke="#44342b" stroke-width="4" d="M43 52 40 79M93 57 96 82M72 68 73 95"/>
+    <path fill="currentColor" d="M38 58 35 22Q35 11 48 16L70 24Q78 27 78 33L78 44 98 54V65L74 77Q70 79 63 76L39 65Z"/>
+    <path opacity=".27" d="M38 58 35 22 68 34 71 77 39 65Z"/>
+    <path fill="white" opacity=".33" d="M40 55 66 44 98 54 71 68Z"/>
+    <path fill="currentColor" d="M37 43 59 33 65 44 40 55ZM65 62 90 50Q100 47 100 57V66L67 80Z"/>
+    <path fill="#000" opacity=".2" d="M67 80V66L100 53V66Z"/>
+  </symbol>
+  <symbol id="lamp" viewBox="0 0 110 100">
+    <path fill="#302217" opacity=".12" d="M2 24 26 22 81 88 63 93 17 49 6 47Z"/>
+    <ellipse cx="74" cy="88" rx="16" ry="6" fill="#4a3930"/>
+    <path stroke="#4a3930" stroke-width="3" d="M74 88V25"/>
+    <path fill="currentColor" d="M48 38 58 9H90L100 38Q74 52 48 38"/>
+    <path opacity=".15" d="M48 38 58 9H72L65 43Z"/>
+    <ellipse cx="74" cy="10" rx="16" ry="5" fill="#725739"/>
+    <ellipse cx="74" cy="10" rx="13" ry="4" fill="#f7e6b8"/>
+  </symbol>
+  <symbol id="plant" viewBox="0 0 110 100">
+    <path fill="#302217" opacity=".12" d="M10 30Q38 8 75 82L56 88Z"/>
+    <path fill="#bb6542" d="M44 59H81L76 88Q63 94 49 88Z"/>
+    <ellipse fill="#584434" cx="62" cy="59" rx="19" ry="6"/>
+    <path fill="none" stroke="#45542f" stroke-width="2" d="M61 60 72 14M61 60 43 28M62 60 85 37"/>
+    <path fill="currentColor" d="M68 33Q57 8 80 3Q84 21 68 33M54 42Q29 41 31 17Q54 19 54 42M72 50Q79 24 102 29Q95 50 72 50M60 57Q42 37 22 50Q37 67 60 57"/>
+    <path fill="#84965e" d="M62 50Q43 12 56 9Q71 17 62 50M65 55Q88 42 95 58Q75 64 65 55"/>
+  </symbol>
+  <symbol id="table" viewBox="0 0 110 100">
+    <ellipse fill="#302217" opacity=".12" transform="rotate(28 44 64)" cx="44" cy="64" rx="47" ry="17"/>
+    <g fill="currentColor">
+      <ellipse cx="69" cy="79" rx="21" ry="9"/>
+      <path d="M64 40H74L79 79H59Z"/>
+      <ellipse cx="69" cy="44" rx="38" ry="17"/>
+    </g>
+    <ellipse cx="69" cy="40" rx="38" ry="17" fill="currentColor"/>
+    <ellipse cx="69" cy="40" rx="38" ry="17" fill="white" opacity=".28"/>
+    <path fill="#fcf6e8" d="M48 39 68 32 86 41 66 49Z"/>
+    <path fill="#b45e40" d="M50 37 68 30 85 39 66 46Z"/>
+  </symbol>
+</svg>

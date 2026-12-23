@@ -8,29 +8,41 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body id="top">
-  <header>
-    <a class="mark" href="#top" aria-label="Nell Maughan home">N<i>M</i></a>
-    <nav aria-label="Portfolio">
-      <a href="#about">About</a>
-      <a href="#work">Projects</a>
-      <a href="#contact">Contact <span aria-hidden="true">↘</span></a>
-    </nav>
-  </header>
   <main>
     <section class="cover" aria-label="Portfolio cover">
-      <div>
-        <p class="label">Portfolio &nbsp; / &nbsp; 2026</p>
-        <h1>Nell<br><i>Maughan</i></h1>
-        <p class="subtitle">Interior Design</p>
-        <a class="enter" href="#work"><span aria-hidden="true">↓</span> Selected projects</a>
+      <div class="scene" aria-hidden="true">
+        <svg><use href="assets/furniture.svg#chair"/></svg>
+        <svg><use href="assets/furniture.svg#plant"/></svg>
+        <svg><use href="assets/furniture.svg#lamp"/></svg>
+        <svg><use href="assets/furniture.svg#table"/></svg>
+        <svg><use href="assets/furniture.svg#chair"/></svg>
+        <svg><use href="assets/furniture.svg#plant"/></svg>
+        <svg><use href="assets/furniture.svg#lamp"/></svg>
+        <svg><use href="assets/furniture.svg#chair"/></svg>
+        <svg><use href="assets/furniture.svg#table"/></svg>
+        <svg><use href="assets/furniture.svg#plant"/></svg>
       </div>
-      <img src="assets/study.svg" width="640" height="720" alt="Illustration of a sunlit arch, terracotta steps and a vase of olive branches">
+      <a class="title" href="#about">
+        <div><span>2026</span><span>Nell Maughan</span></div>
+        <h1><svg viewBox="0 0 600 104" role="img" aria-label="Portfolio"><text x="0" y="96" textLength="596" lengthAdjust="spacingAndGlyphs">PORTFOLIO</text></svg></h1>
+        <p>Interior Design</p>
+      </a>
+      <nav aria-label="Portfolio">
+        <a href="#about">About</a>
+        <a href="#work">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
     </section>
     <section id="about">
-      <img src="assets/nell-maughan.png" width="1179" height="1170" alt="Nell Maughan">
-      <div>
-        <p class="label">The designer</p>
-        <h2>Hi, I’m <i>Nell.</i></h2>
+      <svg width="0" height="0" aria-hidden="true">
+        <clipPath id="silhouette" clipPathUnits="objectBoundingBox">
+          <path d="M.18 1Q.185 .77 .205 .72Q.22 .68 .319 .644C.36 .58 .315 .39 .377 .26Q.43 .11 .60 .154Q.72 .17 .73 .45Q.735 .64 .79 .655Q.86 .66 .89 .84L.925 1Z"/>
+        </clipPath>
+      </svg>
+      <img class="portrait" src="assets/nell-maughan.png" width="1179" height="1170" alt="Nell Maughan">
+      <div class="bio">
+        <h2>Nell<br>Maughan</h2>
+        <h3>Hello!</h3>
         <p>I’m a third-year interior design student at Manchester Metropolitan University. A year studying at Toronto Metropolitan University made me curious about how the same space can feel different to the people who use it.</p>
         <p>I use hand sketches, models and digital drawings to explore how a room might work. I’m especially interested in how layout, colour and materials can help people feel welcome.</p>
         <details id="info">
@@ -38,10 +50,11 @@
           <p>BA (Hons) Interior Design with a Year Abroad, Manchester Metropolitan University. Graduating July 2028.</p>
           <p>Concept development, spatial planning, furniture and finishes, model-making and visual communication. I work in Vectorworks, SketchUp, Photoshop and InDesign.</p>
         </details>
+        <a id="contact" href="mailto:hello@nellmaughan.com">hello@nellmaughan.com ↗</a>
       </div>
     </section>
     <section id="work">
-      <h2>Selected <i>projects</i></h2>
+      <h2>Contents.</h2>
       <div class="projects">
         <a class="strip" href="assets/brewdog-technical-package.pdf" target="_blank" rel="noopener">
           <span class="number">01</span>
@@ -62,11 +75,6 @@
           <span class="pdf">View PDF ↗</span>
         </a>
       </div>
-    </section>
-    <section id="contact">
-      <p class="label">Contact</p>
-      <h2>Get in <i>touch.</i></h2>
-      <a href="mailto:hello@nellmaughan.com">hello@nellmaughan.com ↗</a>
     </section>
   </main>
   <footer>© Nell Maughan Interiors <a href="#top">Back to top ↑</a></footer>
