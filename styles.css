@@ -27,7 +27,7 @@ nav a { padding-block: 12px }
 .identity h2 { font-size: inherit }
 .identity span { display: block; margin-top: .45em; font-size: clamp(13px, 3.5vw, 16px); color: #555 }
 .bio h3 { font-size: 1.55em; margin-bottom: .65em }
-.bio p { font-style: italic; letter-spacing: .02em }
+.bio p { font-size: clamp(.9375rem, 1.1vw, 1.0625rem); line-height: 1.55; font-style: italic; letter-spacing: .01em }
 .bio p + p, #about .education p + h4, .experience article + article { margin-top: 1em }
 #about section { border-top: 1px solid #aaa; padding-top: 18px }
 #about section h3 { font-size: 1.35rem; margin-bottom: 1em }
