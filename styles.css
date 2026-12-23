@@ -36,13 +36,13 @@ nav a { padding-block: 12px }
 #contact a { text-decoration: underline; text-underline-offset: 4px; overflow-wrap: anywhere }
 .phone { display: flex; align-items: baseline; gap: 12px; margin-top: 1em }
 .phone span { width: 140px; border-bottom: 1px solid #aaa }
-#work { padding: 6vw 5vw; display: flex; flex-direction: column-reverse; gap: 4vw; width: min(100%, 1260px); margin: auto }
-#work h2 { font-size: clamp(52px,6vw,110px); letter-spacing: -.06em; font-weight: 500; line-height: 1 }
-.projects { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1.1vw; width: min(100%, max(420px, 75svh)); margin: auto }
+#work { padding: clamp(32px, 5svh, 70px) 5vw; display: flex; flex-direction: column-reverse; gap: clamp(24px, 4svh, 52px); width: min(100%, 1060px); margin: auto }
+#work h2 { font-size: clamp(44px,5vw,78px); letter-spacing: -.06em; font-weight: 500; line-height: 1 }
+.projects { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: min(1vw, 16px); width: min(100%, clamp(390px, 66svh, 680px)); margin: auto }
 .strip { display: grid; grid-template-rows: auto 1fr auto; text-align: right; container-type: inline-size }
 .strip:hover { text-decoration: none }
-.strip div:first-of-type, .number { grid-area: 1 / 1; aspect-ratio: 1 / 3.05; width: 100%; overflow: hidden; position: relative }
-.number { z-index: 1; display: flex; align-items: end; justify-content: end; font: 900 81cqw/.74 Arial,sans-serif; letter-spacing: -.065em; padding-right: .05em; color: transparent; -webkit-text-stroke: 1px white; background: linear-gradient(transparent 71%,#0006) }
+.strip div:first-of-type, .number { grid-area: 1 / 1; aspect-ratio: 1 / 2.55; width: 100%; overflow: hidden; position: relative }
+.number { z-index: 1; display: flex; align-items: end; justify-content: end; font: 900 74cqw/.74 Arial,sans-serif; letter-spacing: -.065em; padding-right: .05em; color: transparent; -webkit-text-stroke: 1px white; background: linear-gradient(transparent 71%,#0006) }
 .strip img { position: absolute; width: auto; left: 50%; translate: -50%; filter: grayscale(1); transition: filter .4s, scale .4s }
 .strip:is(:hover,:focus-visible) img { filter: none; scale: 1.04 }
 .drawing img { height: 220%; top: -18% }
@@ -62,8 +62,8 @@ footer { display: flex; justify-content: space-between; padding: 28px 5vw; font-
   .bio h2 { position: absolute; bottom: 100%; left: min(55vw, calc(11vw + 230px)); font-size: min(7.4vw, 46px); margin-bottom: min(22vw, 115px); transform: translateY(50%) }
   #about section { margin-inline: 6vw }
   #about section + section { margin-top: 32px }
-  #work { padding-block: 14vw; gap: 10vw }
-  .projects { gap: 2vw }
+  #work { padding-block: 10vw; gap: 7vw }
+  .projects { gap: 2vw; width: min(94%, 460px) }
   footer { font-size: 12px }
 }
 @media (prefers-reduced-motion: no-preference) {
