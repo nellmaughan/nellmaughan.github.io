@@ -44,7 +44,7 @@ nav a { padding-block: 12px }
 .number { z-index: 1; display: flex; align-items: end; justify-content: end; font: 900 74cqw/.74 Arial,sans-serif; letter-spacing: -.065em; padding-right: .05em; color: transparent; -webkit-text-stroke: 1px white; background: linear-gradient(transparent 71%,#0006) }
 .strip img { position: absolute; width: auto; left: 50%; translate: -50%; filter: grayscale(1); transition: filter .4s, scale .4s }
 .strip:is(:hover,:focus-visible) img { filter: none; scale: 1.04 }
-.drawing img { height: 220%; top: -18% }
+.drawing img { height: 240%; top: -10%; translate: -21% }
 .exchange img { height: 319%; top: -40%; translate: -81% }
 .colour img { height: 240%; top: -11% }
 .strip h3 { font-size: clamp(14px,11cqw,28px); margin-top: .45em; text-wrap: balance }
