@@ -33,26 +33,8 @@ nav a { padding-block: 12px }
 #info ul { list-style: none; margin: 0; padding: 0; line-height: 1.7 }
 .experience { grid-column: 2; grid-row: 3 }
 #contact { scroll-margin-top: 32px }
-#contact fieldset { min-width: 0; margin: 0; padding: 0; border: 0 }
-#contact label { display: block; font-size: .9rem; font-weight: bold; margin-bottom: 4px }
-#contact input, #contact textarea {
-  display: block;
-  width: 100%;
-  border: 1px solid #888;
-  background: white;
-  color: inherit;
-  font: inherit;
-  padding: 10px;
-  margin-bottom: 14px;
-  border-radius: 0;
-}
-#contact textarea { resize: vertical }
-#contact button { background: #111; color: white; font: inherit; padding: 11px 18px; border: 0; cursor: pointer }
-#contact button:enabled:hover { background: #444 }
-#contact :disabled:is(button, input, textarea) { opacity: .55; cursor: not-allowed }
-#contact [role="status"] { margin-bottom: 16px }
-.phone { display: flex; align-items: baseline; gap: 12px; margin-top: 1em }
-.phone span { width: 140px; border-bottom: 1px solid #aaa }
+.contact-line { display: grid; grid-template-columns: 3.25em minmax(0, 140px); align-items: baseline; gap: 12px; margin-top: 1em }
+.contact-line span { border-bottom: 1px solid #aaa }
 #work { padding: clamp(32px, 5svh, 70px) 5vw; display: flex; flex-direction: column-reverse; gap: clamp(24px, 4svh, 52px); width: min(100%, 1060px); margin: auto }
 #work h2 { font-size: clamp(44px,5vw,78px); letter-spacing: -.06em; font-weight: 500; line-height: 1 }
 .projects { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: min(1vw, 16px); width: min(100%, clamp(390px, 66svh, 680px)); margin: auto }
