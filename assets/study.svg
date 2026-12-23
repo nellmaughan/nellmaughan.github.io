@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 720">
+  <defs>
+    <linearGradient id="plaster" x2=".85" y2=".45">
+      <stop stop-color="#f6d3ac"/><stop offset="1" stop-color="#de9671"/>
+    </linearGradient>
+    <linearGradient id="clay">
+      <stop stop-color="#441b27"/><stop offset=".65" stop-color="#843539"/><stop offset="1" stop-color="#bb5746"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence baseFrequency=".53" numOctaves="3" stitchTiles="stitch"/>
+    </filter>
+    <clipPath id="window"><path d="M235 520V250a165 165 0 0 1 330 0v270Z"/></clipPath>
+    <path id="leaf" d="M0 0Q-11-28 4-51Q13-17 0 0"/>
+  </defs>
+  <path fill="url(#plaster)" d="M0 0h640v720H0z"/>
+  <path fill="#b6614a" d="M0 0h400L0 425Z"/>
+  <path fill="#a64b37" d="M178 520V250a194 167 0 0 1 388 0v270Z"/>
+  <g clip-path="url(#window)">
+    <path fill="#ffe6bf" d="M210 60h370v475H210z"/>
+    <circle fill="#ed7947" cx="446" cy="225" r="69"/>
+    <path fill="#bbb186" d="M200 300Q305 289 430 390L600 325V520H200Z"/>
+    <path fill="#808462" d="M180 437Q369 421 460 350T600 309V530H180Z"/>
+    <path fill="#484f38" d="M201 365Q351 379 600 506V530H201Z"/>
+    <path fill="#ffe0af" d="M210 452H580V530H210Z"/>
+  </g>
+  <path fill="#8d4034" d="M0 603h640v117H0z"/>
+  <path fill="#ffdeb3" d="M178 520l57-68h330l-3 68Z"/>
+  <path fill="#bd5840" d="M178 520h387v48h29v50h29v50h25v60H178Z"/>
+  <path fill="#f6b485" d="M178 552h387l29 16H178Zm0 50h416l29 16H178Zm0 50h445l29 16H178Z"/>
+  <path fill="#efc394" d="M0 559Q257 520 348 604V720H0Z"/>
+  <ellipse fill="#ffdeb4" cx="105" cy="593" rx="243" ry="49"/>
+  <ellipse fill="#b8745d" cx="74" cy="592" rx="121" ry="15"/>
+  <g fill="none" stroke="#343a29" stroke-width="3">
+    <path d="M152 454Q163 314 72 218M149 410Q180 297 300 232M121 292L133 209M181 340L273 310M146 387L60 318"/>
+  </g>
+  <g fill="#383e2a">
+    <use href="#leaf" transform="translate(87 236) rotate(-34)"/>
+    <use href="#leaf" transform="translate(109 268) rotate(-75)"/>
+    <use href="#leaf" transform="translate(130 234) rotate(9)"/>
+    <use href="#leaf" transform="translate(138 335) rotate(-55)"/>
+    <use href="#leaf" transform="translate(142 349) rotate(16)"/>
+    <use href="#leaf" transform="translate(62 320) rotate(-66)"/>
+    <use href="#leaf" transform="translate(102 352) rotate(-97)"/>
+    <use href="#leaf" transform="translate(201 307) rotate(-7)"/>
+    <use href="#leaf" transform="translate(232 277) rotate(12)"/>
+    <use href="#leaf" transform="translate(247 266) rotate(73)"/>
+    <use href="#leaf" transform="translate(283 242) rotate(48)"/>
+    <use href="#leaf" transform="translate(253 317) rotate(72)"/>
+    <use href="#leaf" transform="translate(212 330) rotate(103)"/>
+    <use href="#leaf" transform="translate(163 372) rotate(71)"/>
+  </g>
+  <circle cx="216" cy="510" r="48" fill="none" stroke="#913436" stroke-width="17"/>
+  <path fill="url(#clay)" d="M123 413h57v42c0 12 51 18 51 74q0 41-44 68h-71q-45-23-45-68c0-52 52-60 52-74Z"/>
+  <path filter="url(#grain)" opacity=".29" style="mix-blend-mode:multiply" d="M0 0h640v720H0z"/>
+</svg>
