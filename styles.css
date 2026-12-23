@@ -26,10 +26,12 @@ nav a { padding-block: 12px }
 .bio h2 { font-size: 2.3em; margin-bottom: .85em }
 .bio h3 { font-size: 1.55em; margin-bottom: .65em }
 .bio p { font-style: italic; letter-spacing: .02em }
-.bio p + p, #about h4 + p + h4, .experience article + article { margin-top: 1em }
+.bio p + p, #about .education p + h4, .experience article + article { margin-top: 1em }
 #about section { border-top: 1px solid #aaa; padding-top: 18px }
 #about section h3 { font-size: 1.35rem; margin-bottom: 1em }
 #about h4 { margin: 0 0 .2em }
+.study-period { display: flex; flex-wrap: wrap; gap: .25em .75em; color: #555; font-size: .875rem; margin-bottom: .25em }
+.study-period span { border-left: 1px solid #aaa; padding-left: .75em }
 #info ul { list-style: none; margin: 0; padding: 0; line-height: 1.7 }
 .experience { grid-column: 2; grid-row: 3 }
 #contact { scroll-margin-top: 32px }
