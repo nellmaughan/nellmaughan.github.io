@@ -10,6 +10,27 @@
   --sans: "DM Sans", Arial, sans-serif;
 }
 
+@media (max-width: 700px) {
+  body { overflow-x: hidden; }
+  h1 { font-size: clamp(48px, 16vw, 72px); }
+  h2 { font-size: clamp(42px, 12vw, 60px) !important; }
+  .site-header { padding-top: 20px; padding-bottom: 20px; }
+  .hero { padding-top: 50px; padding-bottom: 70px; }
+  .hero-copy { padding-bottom: 42px; }
+  .hero-art { width: 100%; }
+  .about-copy p { font-size: 14px; }
+  .project-strips { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px 12px; min-height: 0; padding: 0; overflow: visible; }
+  .project-strip { width: auto; min-width: 0; }
+  .strip-image { height: 265px; }
+  .strip-image span { font-size: 48px; left: 8px; }
+  .strip-label { padding-top: 9px; }
+  .strip-label strong { font-size: 11px; }
+  .strip-label span { font-size: 9px; }
+  .contents-list strong { font-size: 17px; }
+  .contents-list em { font-size: 10px; }
+  .info-card li { font-size: 13px; }
+}
+
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); font-size: 15px; line-height: 1.6; }
@@ -79,4 +100,25 @@ h1 em, h2 em { color: var(--terracotta); font-weight: 400; }
   .section-pad { padding-left: 7vw; padding-right: 7vw; }.hero { display: block; min-height: auto; padding-top: 66px; padding-bottom: 92px; }.hero-copy { padding-bottom: 58px; }.hero-art { width: 89%; margin: 0 0 0 auto; }.eyebrow { margin-bottom: 20px; }.lede { margin-top: 24px; }.hero-title { margin: 22px 0 30px; }
   .work { padding-top: 88px; padding-bottom: 100px; }.section-intro { display: block; margin-bottom: 43px; }.section-intro h2 { margin-bottom: 23px; }.section-intro p:last-child { margin-top: 0; }.project-grid { display: block; }.project-small, .project-third { width: 86%; margin: 55px 0 0 auto; }.project-third { margin-top: 55px; }.project-image-one { aspect-ratio: 1; }
   .project-strips { gap: 10px; min-height: 440px; padding-bottom: 10px; }.project-strip { flex-basis: 137px; }.strip-image { height: 335px; }.strip-label { display: block; }.strip-label span { display: block; margin-top: 7px; text-align: left; }.contents { display: block; padding-top: 88px; padding-bottom: 92px; }.contents-heading { margin-bottom: 43px; }.contents-list a { grid-template-columns: 30px 1fr 20px; gap: 10px; }.contents-list em { grid-column: 2; }.contents-list b { grid-column: 3; grid-row: 1 / span 2; }.about { display: block; padding-top: 95px; padding-bottom: 92px; }.portrait-frame { width: 82%; margin: 0 auto 75px; }.about-copy h2 { margin-bottom: 23px; }.about-note { margin-top: 27px; }.info { padding-top: 88px; padding-bottom: 100px; }.info-intro { margin-bottom: 43px; }.info-grid { display: block; border: 0; background: transparent; }.info-card { min-height: auto; margin-bottom: 2px; padding: 28px 24px; }.project-dialog { width: 91vw; max-height: 88vh; overflow: auto; }.dialog-inner { display: block; }.dialog-cover { min-height: 310px; }.dialog-copy { padding: 48px 8% 45px; }.dialog-copy h2 { margin-bottom: 20px; }.dialog-details { margin: 32px 0; }.contact { padding-top: 100px; padding-bottom: 105px; }.site-footer { flex-wrap: wrap; padding: 22px 7vw; }.site-footer span:nth-child(2) { order: 3; width: 100%; }.site-footer a { margin-left: auto; }
+}
+
+@media (max-width: 700px) {
+  body { overflow-x: hidden; }
+  h1 { font-size: clamp(48px, 16vw, 72px); }
+  h2 { font-size: clamp(42px, 12vw, 60px) !important; }
+  .site-header { padding-top: 20px; padding-bottom: 20px; }
+  .hero { padding-top: 50px; padding-bottom: 70px; }
+  .hero-copy { padding-bottom: 42px; }
+  .hero-art { width: 100%; }
+  .about-copy p { font-size: 14px; }
+  .project-strips { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px 12px; min-height: 0; padding: 0; overflow: visible; }
+  .project-strip { width: auto; min-width: 0; flex: none; }
+  .strip-image { height: 265px; }
+  .strip-image span { font-size: 48px; left: 8px; }
+  .strip-label { padding-top: 9px; }
+  .strip-label strong { font-size: 11px; }
+  .strip-label span { font-size: 9px; }
+  .contents-list strong { font-size: 17px; }
+  .contents-list em { font-size: 10px; }
+  .info-card li { font-size: 13px; }
 }
