@@ -13,8 +13,7 @@ h1 text { font: 1000 124px Arial, sans-serif; letter-spacing: -6px; stroke: blac
 nav { position: absolute; bottom: 3%; display: flex; gap: 32px; font-size: 13px }
 nav a { padding-block: 12px }
 #about { background: #fcfcfc; display: grid; position: relative; grid-template-columns: 40% 1fr; align-items: center; overflow: hidden; min-height: min(95svh, 68vw) }
-#about svg { position: absolute }
-.portrait { width: 138%; height: auto; align-self: end; margin-left: -29%; filter: grayscale(1); clip-path: url(#silhouette) }
+.portrait { width: min(72%, 360px); height: auto; aspect-ratio: 1; object-fit: cover; justify-self: center; filter: grayscale(1) }
 .bio { position: relative; padding: 8vw 7vw 8vw 0; max-width: 950px; font-size: clamp(16px,1.33vw,23px) }
 .bio h2, h3 { text-transform: uppercase; line-height: 1.05; letter-spacing: -.035em }
 .bio h2 { font-size: 2.3em; margin-bottom: 1.4em }
@@ -42,10 +41,10 @@ footer { display: flex; justify-content: space-between; padding: 28px 5vw; font-
   .title { width: 80vw }
 }
 @media (max-width: 760px) {
-  #about { display: block }
-  .portrait { width: 71%; margin-left: -13%; display: block }
+  #about { display: block; padding-top: 48px }
+  .portrait { width: min(44vw, 230px); justify-self: start; margin-left: 6vw; display: block }
   .bio { padding: 32px 6vw 50px }
-  .bio h2 { position: absolute; bottom: 100%; left: 51%; font-size: 7.4vw; margin-bottom: 18vw }
+  .bio h2 { position: absolute; bottom: 100%; left: min(55vw, calc(11vw + 230px)); font-size: min(7.4vw, 46px); margin-bottom: min(22vw, 115px); transform: translateY(50%) }
   #contact { margin-top: 1em }
   #work { padding-block: 14vw; gap: 10vw }
   .projects { gap: 2vw }
