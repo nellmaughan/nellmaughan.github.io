@@ -23,7 +23,9 @@ nav a { padding-block: 12px }
 .portrait { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; align-self: center; filter: grayscale(1) }
 .bio { position: relative; font-size: clamp(16px,1.3vw,20px) }
 .bio h2, h3 { text-transform: uppercase; line-height: 1.05; letter-spacing: -.035em }
-.bio h2 { font-size: 2.3em; margin-bottom: .85em }
+.identity { font-size: 2.3em; margin-bottom: .7em }
+.identity h2 { font-size: inherit }
+.identity span { display: block; margin-top: .45em; font-size: clamp(13px, 3.5vw, 16px); color: #555 }
 .bio h3 { font-size: 1.55em; margin-bottom: .65em }
 .bio p { font-style: italic; letter-spacing: .02em }
 .bio p + p, #about .education p + h4, .experience article + article { margin-top: 1em }
@@ -65,7 +67,7 @@ footer { display: flex; justify-content: space-between; padding: 28px 5vw; font-
   #about { display: block; padding: 48px 0 }
   .portrait { width: min(44vw, 230px); justify-self: start; margin-left: 6vw; display: block }
   .bio { padding: 32px 6vw 50px }
-  .bio h2 { position: absolute; bottom: 100%; left: min(55vw, calc(11vw + 230px)); font-size: min(7.4vw, 46px); margin-bottom: min(22vw, 115px); transform: translateY(50%) }
+  .identity { position: absolute; bottom: 100%; left: min(55vw, calc(11vw + 230px)); font-size: min(7.4vw, 46px); margin-bottom: min(22vw, 115px); transform: translateY(50%) }
   #about section { margin-inline: 6vw }
   #about section + section { margin-top: 32px }
   #work { padding-block: 10vw; gap: 7vw }
